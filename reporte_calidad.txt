@@ -1,0 +1,18 @@
+Dataset cargado: 10881 filas, 26 columnas
+'tipo_procedimiento': se normalizaron espacios, 29 -> 28 valores únicos
+Moneda normalizada: 36 montos en USD convertidos a Gs. (tasa referencial 5700)
+Montos sin definir (<=0): 38 registros marcados en 'monto_sin_definir' (no eliminados)
+Outliers de monto detectados (>3×IQR): 1095 registros marcados en 'outlier_monto'
+Fechas parseadas y columnas 'anio', 'mes', 'trimestre' derivadas
+'organismo_financiador': 10537 nulos imputados como 'Fondos Nacionales'
+'observaciones' y 'restricciones': nulos conservados, se agregaron banderas 'tiene_observaciones' / 'tiene_restricciones'
+Validación de duplicados: 0 filas exactas duplicadas, 0 'id' duplicados
+
+--- Resumen final ---
+Filas: 10881 | Columnas: 34
+Monto total adjudicado (Gs., normalizado): 13,718,458,857,123
+Instituciones (convocante) únicas: 379
+Categorías únicas: 25
+Rango de fechas: 2016-01-04 a 2016-12-30
+
+Dataset limpio guardado en output/adjudicaciones_2016_clean.csv
